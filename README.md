@@ -2,8 +2,8 @@
 
 **Overview:** REST API for HarvestLink Board, a farmgate price and post-harvest learning platform for Ghanaian farmers and buyers. Node.js, Express, PostgreSQL, JWT auth.
 
-**Frontend repo:** <link>  
-**Deployment:** Backend (Render): `<render-url>` · Frontend (GitHub Pages): `<pages-url>`
+**Frontend repo:** https://github.com/curtissam/harvestlink-frontend  
+**Deployment:** Backend (Render): https://harvestlink-backend-rrnz.onrender.com · Frontend (GitHub Pages): https://curtissam.github.io/harvestlink-frontend/
 
 ## Login details (seeded automatically on first start)
 | Role | Email | Password |
