@@ -1,0 +1,40 @@
+# HarvestLink Board: Backend API
+
+**Overview:** REST API for HarvestLink Board, a farmgate price and post-harvest learning platform for Ghanaian farmers and buyers. Node.js, Express, PostgreSQL, JWT auth.
+
+**Frontend repo:** <link>  
+**Deployment:** Backend (Render): `<render-url>` · Frontend (GitHub Pages): `<pages-url>`
+
+## Login details (seeded automatically on first start)
+| Role | Email | Password |
+|---|---|---|
+| Admin | admin@example.com | password123 |
+| Farmer | farmer@example.com | password123 |
+| Buyer | buyer@example.com | password123 |
+
+## Feature checklist
+- ✅ Registration and login with Farmer and Buyer roles (admin is seeded)
+- ✅ Profile with region, contact and preferred market; users can update it
+- ✅ Sellers post produce, variety, quantity, unit price, market, availability window and freshness status
+- ✅ Search and filter by produce, market/location and freshness status
+- ✅ Buyers send inquiries and track Pending / Accepted / Declined; farmers accept or decline
+- ✅ Post-harvest guide with search and crop/topic filter
+- ✅ Admin edits or removes any listing; admin adds, edits and deletes guides
+- ✅ Admin summary: active listings, inquiries placed, users by role
+
+## Run locally
+1. Install Node 18+ and PostgreSQL, then `createdb harvestlink`
+2. `cp .env.example .env` and edit values
+3. `npm install && npm start` (tables and demo data are created on start)
+
+## Deploy on Render
+Create a PostgreSQL instance and a Web Service from this repo. Build: `npm install`. Start: `npm start`. Set `DATABASE_URL` (internal URL), `JWT_SECRET`, and `FRONTEND_URL` (your GitHub Pages origin, no trailing slash).
+
+## AI Accountability & Attribution Log
+Fill this in honestly with your own details.
+
+| AI tool | Task | What I modified or verified myself |
+|---|---|---|
+| | | |
+
+**Reflection (2–3 sentences):** describe one bug or design choice you resolved yourself.
