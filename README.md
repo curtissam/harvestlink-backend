@@ -38,3 +38,4 @@ Fill this in honestly with your own details.
 | Claude | Generated the Express/PostgreSQL API, database schema and seed data | Set up Node and PostgreSQL locally, ran the API, and tested every endpoint through the app as buyer, farmer and admin |
 
 **Reflection (2–3 sentences):** describe one bug or design choice you resolved yourself.
+My Render deployment kept failing because the app could not find the database. I worked through the logs with Claude's help and found that the Internal Database URL only works inside one region, and my database (Virginia) and web service (Ohio) were in different regions. I noticed the mismatch when the External URL showed "virginia", switched DATABASE_URL to it, redeployed and confirmed the live site loaded data. I also initially pasted the URL into the wrong field in Render's environment settings, so I learned to check key/value placement.
