@@ -35,6 +35,6 @@ Fill this in honestly with your own details.
 
 | AI tool | Task | What I modified or verified myself |
 |---|---|---|
-| | | |
+| Claude | Generated the Express/PostgreSQL API, database schema and seed data | Set up Node and PostgreSQL locally, ran the API, and tested every endpoint through the app as buyer, farmer and admin |
 
 **Reflection (2–3 sentences):** describe one bug or design choice you resolved yourself.
